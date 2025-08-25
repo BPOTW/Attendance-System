@@ -1,27 +1,27 @@
- 0  TFT res
- 1  extra
- 2  TFT cs
- 3  extra
- 4  TFT dc
- 15 RFID rst
- 12 touch
- 13 TFT mosi
- 14 TFT sck
- 5  RFID cs
- 16 RX
- 17 TX
- 18 sck
- 19 miso
- 21 sda
- 22 scl
- 23 mosi
- 25 extra
- 26 sd cs
- 27 touch
- 32 buzzer
- 33 relay out
- 34 battery input
- 35 main power input
+Pin 0  TFT res
+Pin 1  extra
+Pin 2  TFT cs
+Pin 3  extra
+Pin 4  TFT dc
+Pin 15 RFID rst
+Pin 12 touch
+Pin 13 TFT mosi
+Pin 14 TFT sck
+Pin 5  RFID cs
+Pin 16 RX
+Pin 17 TX
+Pin 18 sck
+Pin 19 miso
+Pin 21 sda
+Pin 22 scl
+Pin 23 mosi
+Pin 25 extra
+Pin 26 sd cs
+Pin 27 touch
+Pin 32 buzzer
+Pin 33 relay out
+Pin 34 battery input
+Pin 35 main power input
 
 Bluetooth Data Format:
  * The expected data format is a string with fields separated by '/' characters.
@@ -95,3 +95,4 @@ Bluetooth Data Format:
     BLS : Set delay to send data from device to app .            (Syntex : /BLS/value from 1- 10 in seconds/key)
     reset : Reset the device to default settings .               (Syntex : /reset/key)
     key 1122
+
